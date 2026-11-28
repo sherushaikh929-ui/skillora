@@ -80,6 +80,15 @@ form.addEventListener('submit', event => {
   const leads = JSON.parse(localStorage.getItem('skillora_demo_leads') || '[]');
   leads.push(lead);
   localStorage.setItem('skillora_demo_leads', JSON.stringify(leads));
+
+  // Meta Pixel Lead Event Tracking
+  if (typeof fbq === 'function') {
+    fbq('track', 'Lead', {
+      content_name: lead.course,
+      content_category: 'Course Enquiry'
+    });
+  }
+
   form.hidden = true;
   modalTitle.hidden = true;
   modalIntro.hidden = true;
