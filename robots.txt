@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://skillora.example/sitemap.xml
+Sitemap: https://sherushaikh929-ui.github.io/skillora/sitemap.xml

@@ -4,13 +4,100 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Build practical, career-ready skills with Skillora. Explore expert-designed courses in data, technology, business and marketing.">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#f7f9ff">
   <title>Skillora — Learn Skills. Build Your Future.</title>
+  <link rel="canonical" href="https://sherushaikh929-ui.github.io/skillora/">
+
+  <!-- Open Graph & Social SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skillora">
+  <meta property="og:title" content="Skillora — Learn Skills. Build Your Future.">
+  <meta property="og:description" content="Build practical, career-ready skills with Skillora. Explore expert-designed courses in data, technology, business and marketing.">
+  <meta property="og:url" content="https://sherushaikh929-ui.github.io/skillora/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skillora — Learn Skills. Build Your Future.">
+  <meta name="twitter:description" content="Build practical, career-ready skills with Skillora. Explore expert-designed courses in data, technology, business and marketing.">
+
+  <!-- Critical CSS Preload & Non-Blocking Font Loading for Sub-Second LCP -->
+  <link rel="preload" href="assets/styles.css" as="style" fetchpriority="high">
+  <link rel="stylesheet" href="assets/styles.css" fetchpriority="high">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://sherushaikh929-ui.github.io/skillora/#organization",
+        "name": "Skillora",
+        "url": "https://sherushaikh929-ui.github.io/skillora/",
+        "logo": "https://sherushaikh929-ui.github.io/skillora/assets/favicon.svg",
+        "email": "hello@skillora.example",
+        "description": "Build practical, career-ready skills with Skillora. Explore expert-designed courses in data, technology, business and marketing."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sherushaikh929-ui.github.io/skillora/#website",
+        "url": "https://sherushaikh929-ui.github.io/skillora/",
+        "name": "Skillora",
+        "publisher": { "@id": "https://sherushaikh929-ui.github.io/skillora/#organization" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Skillora Learning Paths",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Course",
+              "name": "Data Analytics",
+              "description": "Turn raw information into decisions that matter. Learn to analyse, interpret and communicate data.",
+              "provider": { "@id": "https://sherushaikh929-ui.github.io/skillora/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Course",
+              "name": "Web Development",
+              "description": "Bring ideas to life by learning how websites are designed, built and made interactive.",
+              "provider": { "@id": "https://sherushaikh929-ui.github.io/skillora/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Course",
+              "name": "Digital Marketing",
+              "description": "Understand audiences, build campaigns and learn how brands grow in a digital-first world.",
+              "provider": { "@id": "https://sherushaikh929-ui.github.io/skillora/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Course",
+              "name": "Business Foundations",
+              "description": "Explore how businesses work, solve problems and turn promising ideas into valuable outcomes.",
+              "provider": { "@id": "https://sherushaikh929-ui.github.io/skillora/#organization" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <!-- Meta Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s)
@@ -96,6 +183,6 @@
   <footer class="footer"><div class="container footer-main"><div><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>skillora<span class="brand-period">.</span></span></a><p>Learn skills. Build your future.<br>Make your next move a skilled one.</p></div><div class="footer-links"><div><b>Explore</b><a href="#courses">Learning paths</a><a href="#approach">How it works</a><a href="#about">Our approach</a></div><div><b>Get in touch</b><a href="mailto:hello@skillora.example">hello@skillora.example</a><a href="#contact">Talk to an advisor</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Skillora. All rights reserved.</span><span>Made for your next move. <b>✳</b></span></div></footer>
 
   <div class="modal-backdrop" id="leadModal" aria-hidden="true"><section class="lead-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close dialog">×</button><div class="modal-eyebrow">LET'S FIND YOUR PATH</div><h2 id="modalTitle">Tell us what you're<br><span class="gradient-text">working towards.</span></h2><p class="modal-intro">Share a few details and our learning team can help you explore your options.</p><form id="leadForm"><label>Full name<input name="name" type="text" placeholder="Your name" required minlength="2"></label><label>Email address<input name="email" type="email" placeholder="you@example.com" required></label><label>I'm interested in<select name="course" id="leadCourse" required><option value="">Choose a learning path</option><option>Data Analytics</option><option>Web Development</option><option>Digital Marketing</option><option>Business Foundations</option><option>I'm still exploring</option></select></label><label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted about my learning enquiry. <a href="#privacy">Privacy details</a>.</span></label><button class="btn modal-submit" type="submit">Send my enquiry <span>↗</span></button><p class="form-note">Demo form: your enquiry is saved only in this browser. No information is sent to a server.</p></form><div class="success-state" id="successState" hidden><div class="success-icon">✓</div><h3>You're on your way.</h3><p>Your demo enquiry has been saved in this browser. Connect a secure backend before collecting real leads.</p><button class="btn" id="successClose">Done</button></div></section></div>
-  <script src="assets/script.js"></script>
+  <script src="assets/script.js" defer></script>
 </body>
 </html>
